@@ -1,0 +1,6 @@
+manufacturer_id,manufacturer_name,country,contact_email,created_at
+M001,MedLife Pharma,India,contact@medlife.example,2026-01-01 10:00:00
+M002,HealthCure Labs,India,info@healthcure.example,2026-01-02 10:00:00
+M003,GlobalMed Ltd,Germany,support@globalmed.example,2026-01-03 10:00:00
+M004,BioHealth Pharma,USA,contact@biohealth.example,2026-01-04 10:00:00
+M005,MediCare Industries,India,info@medicare.example,2026-01-05 10:00:00

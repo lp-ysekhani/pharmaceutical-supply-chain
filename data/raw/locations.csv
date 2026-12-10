@@ -1,0 +1,9 @@
+location_id,location_name,location_type,city,state,country,created_at
+L001,Central Warehouse,Warehouse,Mumbai,Maharashtra,India,2026-01-01 10:00:00
+L002,Regional Warehouse,Warehouse,Pune,Maharashtra,India,2026-01-01 10:00:00
+L003,City Hospital,Hospital,Mumbai,Maharashtra,India,2026-01-01 10:00:00
+L004,HealthPlus Pharmacy,Pharmacy,Pune,Maharashtra,India,2026-01-01 10:00:00
+L005,Apollo Hospital,Hospital,Delhi,Delhi,India,2026-01-01 10:00:00
+L006,MedCare Pharmacy,Pharmacy,Ahmedabad,Gujarat,India,2026-01-01 10:00:00
+L007,North Warehouse,Warehouse,Delhi,Delhi,India,2026-01-01 10:00:00
+L008,Sunrise Hospital,Hospital,Bengaluru,Karnataka,India,2026-01-01 10:00:00

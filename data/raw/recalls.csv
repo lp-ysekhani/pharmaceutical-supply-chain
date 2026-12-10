@@ -1,0 +1,4 @@
+recall_id,batch_id,recall_date,recall_reason,recall_severity,recall_status,created_at
+R101,B101,2026-09-01,Contamination detected,Critical,Active,2026-09-01 10:00:00
+R102,B103,2026-09-05,Incorrect labeling,Medium,Completed,2026-09-05 10:00:00
+R103,B105,2026-09-10,Packaging defect,Low,Active,2026-09-10 10:00:00
